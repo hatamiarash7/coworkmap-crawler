@@ -1,6 +1,6 @@
 # coworkmap crawler
 
-Crawl <coworkmap.ir> and export data as CSV. It's a simple script for personal project and probably won't be interesting to you 😂 So just use it to get an idea.
+Crawl [coworkmap.ir](https://coworkmap.ir/) and export data as CSV. It's a simple script for personal project and probably won't be interesting to you 😂 So just use it to get an idea.
 
 ## How-TO
 
